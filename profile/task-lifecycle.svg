@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="900" viewBox="0 0 960 900" role="img" aria-labelledby="title description">
-  <title id="title">Cladix Agent OS · One task, many possible futures</title>
+  <title id="title">Cladix Agent OS · The life of a task</title>
   <desc id="description">A build fix waits overnight without a worker. Three workers try independent patches from the same checkpoint. Only B receives permission to publish. Its receipt stays in the task history even after compute returns to zero.</desc>
   <defs>
     <linearGradient id="shade" x2="0" y2="1">
