@@ -1,121 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="1036" viewBox="0 0 960 1036" role="img" aria-labelledby="title summary">
-  <title id="title">Cladix Agent OS</title>
-  <desc id="summary">A persistent coding session and three isolated rollouts shape the design of Cladix. The OS manages tasks, state, resources, execution, security and policy. It exports run histories for evaluation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680" role="img" aria-labelledby="title description">
+  <title id="title">Cladix Agent OS · One task, many possible futures</title>
+  <desc id="description">A build fix waits overnight without a worker. Three workers try independent patches from the same checkpoint. Only B receives permission to publish. Its receipt stays in the task history even after compute returns to zero.</desc>
   <defs>
-    <linearGradient id="demand" x2="0" y2="1">
-      <stop stop-color="#bbaaff" stop-opacity=".48"/>
-      <stop offset="1" stop-color="#bbaaff" stop-opacity=".04"/>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#bbaaff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#bbaaff" stop-opacity="0"/>
     </linearGradient>
-    <g id="row">
-      <rect width="896" height="92" rx="13" fill="#1c1c24" stroke="#393941"/>
-    </g>
-    <g id="four" fill="#292933">
-      <use xlink:href="#row"/>
-      <rect x="16" y="40" width="210" height="39" rx="7"/>
-      <rect x="234" y="40" width="210" height="39" rx="7"/>
-      <rect x="452" y="40" width="210" height="39" rx="7"/>
-      <rect x="670" y="40" width="210" height="39" rx="7"/>
-    </g>
-    <g id="five" fill="#292933">
-      <use xlink:href="#row"/>
-      <rect x="16" y="40" width="166" height="39" rx="7"/>
-      <rect x="190" y="40" width="166" height="39" rx="7"/>
-      <rect x="364" y="40" width="168" height="39" rx="7"/>
-      <rect x="540" y="40" width="166" height="39" rx="7"/>
-      <rect x="714" y="40" width="166" height="39" rx="7"/>
-    </g>
     <style>
-      text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #f8f7fb }
-      .tag { font: bold 14px monospace; letter-spacing: 1.8px; fill: #bdbcc9 }
-      .heading { font-size: 21px; font-weight: bold }
-      .label { font-size: 19px; font-weight: bold; fill: #c5b7ff }
-      .item { font-size: 17px; text-anchor: middle }
-      .note { font-size: 16px; fill: #bdbcc9 }
-      .question { font-size: 16px; text-anchor: end; fill: #c2c1cf }
-      .pulse { opacity: 0 }
+      text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #f8f7fb; font-size: 18px }
+      .hero { font-size: 36px; font-weight: bold; letter-spacing: -1px }
+      .name { font-size: 21px; font-weight: bold }
+      .key { font: bold 14px monospace; letter-spacing: 1.3px }
+      .small { font-size: 16px; fill: #c4c2d2 }
+      .purple { fill: #c6b6ff }
+      .green { fill: #80e1c3 }
+      .gold { fill: #ffcc88 }
+      .link { fill: none; stroke-linecap: round; stroke-linejoin: round }
+      .signal { opacity: 0 }
       @media (prefers-reduced-motion: no-preference) {
-        .pulse { opacity: 1; stroke-dasharray: 15 460; animation: flow 5s linear infinite }
-        @keyframes flow { from { stroke-dashoffset: 15 } to { stroke-dashoffset: -460 } }
+        .signal { opacity: 1; stroke-dasharray: 16 820; animation: move 9s linear infinite }
+        @keyframes move { from { stroke-dashoffset: 16 } to { stroke-dashoffset: -820 } }
       }
     </style>
   </defs>
-  <rect width="960" height="1036" rx="22" fill="#131318"/>
-  <g transform="translate(26 18) scale(.52)" fill="#bbaaff">
+  <rect width="960" height="680" rx="22" fill="#131318"/>
+  <g transform="translate(31 20) scale(.39)" fill="#bbaaff">
     <path d="M14 21H31C57 21 61 55 87 64C61 73 57 107 31 107H14L44 64Z"/>
     <path d="M114 21H98C83 21 76 32 69 42Q76 51 87 55ZM114 107H98C83 107 76 96 69 86Q76 77 87 73Z"/>
   </g>
-  <text x="101" y="63" font-size="35" font-weight="bold" letter-spacing="-1">Cladix <tspan fill="#bbaaff">Agent OS</tspan></text>
-  <text x="928" y="59" text-anchor="end" font-size="19" fill="#bdbcc9">Rethinking the Operating System for Agents.</text>
-  <g transform="translate(32 100)">
-    <rect width="438" height="154" rx="15" fill="#211e30" stroke="#514667"/>
-    <text x="22" y="35" class="heading">Long-running agents</text>
-    <g transform="translate(24 49)">
-      <path d="M0 54V39H33V26H65V6H104V33H124V47H242V26H267V1H317V20H343V39H390V54Z" fill="url(#demand)"/>
-      <path d="M0 39H33V26H65V6H104V33H124V47H242V26H267V1H317V20H343V39H390" stroke="#bbaaff" stroke-width="2" fill="none"/>
-      <path d="M0 58H390" stroke="#8c79dc" stroke-width="3"/>
-      <path d="M0 58H390" class="pulse" stroke="#fff" stroke-width="3"/>
-      <g fill="#d2c6ff"><circle cy="58" r="4"/><circle cx="124" cy="58" r="4"/><circle cx="242" cy="58" r="4"/><circle cx="390" cy="58" r="4"/></g>
-    </g>
-    <text class="note" y="136"><tspan x="24">Edit</tspan><tspan x="207" text-anchor="middle">Wait for review</tspan><tspan x="414" text-anchor="end">Resume build</tspan></text>
+  <text x="94" y="52" class="name">Cladix <tspan class="purple">Agent OS</tspan></text>
+  <text x="922" y="50" text-anchor="end" class="key small">DESIGN PROPOSAL</text>
+  <text x="36" y="109" class="hero">One task, many possible futures.</text>
+  <text x="38" y="144" class="small">A coding agent has one goal — fix a failing build and publish a patch after approval.</text>
+  <rect x="36" y="174" width="888" height="274" rx="16" fill="#1b1a23" stroke="#3b374b"/>
+  <path d="M402 175H668V447H402Z" fill="url(#shade)"/>
+  <g text-anchor="middle" class="purple">
+    <text class="key purple" x="113" y="205">INVESTIGATE</text>
+    <text class="key purple" x="290" y="205">WAIT</text>
+    <text class="key purple" x="535" y="205">EXPLORE</text>
+    <text class="key gold" x="735" y="205">APPROVE</text>
+    <text class="key green" x="860" y="205">PUBLISH</text>
   </g>
-  <g transform="translate(490 100)">
-    <rect width="438" height="154" rx="15" fill="#172625" stroke="#34564e"/>
-    <text x="22" y="35" class="heading">RL rollout bursts</text>
-    <g fill="none" stroke="#80e1c3" stroke-width="2.5">
-      <path id="branches" d="M24 80H110C145 80 137 52 171 52H318 M110 80H410 M110 80C145 80 137 108 171 108H364"/>
-      <path class="pulse" stroke="#fff" d="M24 80H110C145 80 137 52 171 52H318"/>
-      <path class="pulse" stroke="#fff" d="M24 80H410"/>
-      <path class="pulse" stroke="#fff" d="M24 80H110C145 80 137 108 171 108H364"/>
-    </g>
-    <g fill="#80e1c3">
-      <path d="M30 71L39 80L30 89L21 80Z"/>
-      <circle cx="110" cy="80" r="4"/><circle cx="318" cy="52" r="5"/><circle cx="410" cy="80" r="5"/><circle cx="364" cy="108" r="5"/>
-    </g>
-    <text class="note" y="136"><tspan x="22">One snapshot</tspan><tspan x="416" text-anchor="end">Independent attempts</tspan></text>
+  <path d="M186 221V564M402 221V564M668 221V564M800 221V564" stroke="#484550" stroke-dasharray="4 6"/>
+  <g class="link" stroke-width="3">
+    <path stroke="#bbaaff" d="M64 309H186M402 309H668"/>
+    <path stroke="#bbaaff" stroke-dasharray="5 8" d="M186 309H402"/>
+    <path stroke="#a697ce" d="M402 309C450 309 431 250 486 250H610M402 309C450 309 431 368 486 368H638"/>
+    <path stroke="#ffcc88" d="M668 309H800"/>
+    <path stroke="#80e1c3" d="M800 309H889"/>
+    <path class="signal" stroke="#fff" d="M64 309H889"/>
   </g>
-  <path d="M251 254V276H709V254M480 276V298" fill="none" stroke="#696478" stroke-width="2"/>
-  <circle cx="480" cy="276" r="4" fill="#bbaaff"/>
-  <text class="tag" x="32" y="282">TARGET ARCHITECTURE</text>
-  <g transform="translate(32 298)">
-    <use xlink:href="#five"/>
-    <text class="label" x="18" y="27">Agent orchestration</text>
-    <text class="question" x="878" y="27">What wakes an agent and keeps its task on track?</text>
-    <text class="item" y="66"><tspan x="99">Event triggers</tspan><tspan x="273">Task queues</tspan><tspan x="448">Dispatch</tspan><tspan x="623">Cancellation</tspan><tspan x="797">Failure recovery</tspan></text>
+  <circle cx="64" cy="309" r="6" fill="#c6b6ff"/>
+  <path d="M186 298l11 11-11 11-11-11ZM402 298l11 11-11 11-11-11Z" fill="#c6b6ff"/>
+  <g text-anchor="middle">
+    <text x="124" y="284">Reproduce</text>
+    <text x="294" y="284">Overnight</text>
+    <text x="186" y="345" class="small">Checkpoint</text>
+    <text x="402" y="345" class="small">Fork</text>
+    <text x="543" y="240" class="small">A · Tests fail</text>
+    <text x="543" y="296">B · Tests pass</text>
+    <text x="543" y="395" class="small">C · Too slow</text>
+    <text x="735" y="252" class="gold">B only</text>
+    <text x="735" y="274" class="small">Publish once</text>
+    <text x="859" y="284" class="green">Patch B</text>
+    <text x="859" y="345" class="small">Receipt</text>
   </g>
-  <g transform="translate(32 401)">
-    <use xlink:href="#four"/>
-    <text class="label" x="18" y="27">State &amp; branching</text>
-    <text class="question" x="878" y="27">What survives a pause or becomes the start of a new rollout?</text>
-    <text class="item" y="66"><tspan x="121">Durable workspaces</tspan><tspan x="339">Checkpoints</tspan><tspan x="557">Suspend &amp; resume</tspan><tspan x="775">Isolated forks</tspan></text>
+  <path stroke="#a697ce" stroke-width="3" d="M610 243v14M638 361v14"/>
+  <circle cx="668" cy="309" r="6" fill="#ffcc88"/>
+  <g class="link" stroke="#ffcc88" stroke-width="2.5">
+    <rect x="722" y="301" width="26" height="21" rx="4" fill="#292521"/>
+    <path d="M728 301v-5a7 7 0 0 1 14 0v5"/>
+    <path d="M730 311l4 4 7-8"/>
   </g>
-  <g transform="translate(32 504)">
-    <use xlink:href="#four"/>
-    <text class="label" x="18" y="27">Scheduling &amp; elasticity</text>
-    <text class="question" x="878" y="27">Where should work run, and when can it release compute?</text>
-    <text class="item" y="66"><tspan x="121">Fair queuing</tspan><tspan x="339">Worker placement</tspan><tspan x="557">Live resizing</tspan><tspan x="775">Idle reclamation</tspan></text>
+  <circle cx="889" cy="309" r="10" fill="#80e1c3"/>
+  <path class="link" stroke="#131318" stroke-width="2.5" d="M884 309l4 4 6-8"/>
+  <path d="M64 422H889V363" class="link" stroke="#8273ae" stroke-width="1.5"/>
+  <rect x="278" y="407" width="400" height="29" rx="14" fill="#312b46"/>
+  <text x="478" y="427" class="purple" text-anchor="middle">One task history keeps all three outcomes</text>
+  <text x="38" y="480" class="key green">ACTIVE WORKERS</text>
+  <g fill="#203d36" stroke="#589a88">
+    <rect x="64" y="540" width="122" height="24" rx="4"/>
+    <rect x="402" y="484" width="208" height="24" rx="4"/>
+    <rect x="402" y="512" width="236" height="24" rx="4"/>
+    <rect x="402" y="540" width="266" height="24" rx="4"/>
+    <rect x="800" y="540" width="89" height="24" rx="4"/>
   </g>
-  <g transform="translate(32 607)">
-    <use xlink:href="#five"/>
-    <text class="label" x="18" y="27">Execution environment</text>
-    <text class="question" x="878" y="27">What does the agent get inside its computer?</text>
-    <text class="item" y="66"><tspan x="99">Runtime images</tspan><tspan x="273">Sandboxes</tspan><tspan x="448">Filesystems</tspan><tspan x="623">Shell &amp; desktop</tspan><tspan x="797">Networking</tspan></text>
+  <g text-anchor="middle">
+    <text x="125" y="558" class="small">1</text>
+    <text x="294" y="558" class="small">0</text>
+    <text x="506" y="502" class="small">A</text>
+    <text x="520" y="530" class="small">C</text>
+    <text x="535" y="558" class="small">B</text>
+    <text x="734" y="558" class="small">0</text>
+    <text x="845" y="558" class="small">1</text>
   </g>
-  <g transform="translate(32 710)">
-    <use xlink:href="#four"/>
-    <text class="label" x="18" y="27">Security &amp; isolation</text>
-    <text class="question" x="878" y="27">Whose identity does the agent use, and what can it reach?</text>
-    <text class="item" y="66"><tspan x="121">Agent identity</tspan><tspan x="339">Scoped credentials</tspan><tspan x="557">Tenant isolation</tspan><tspan x="775">Egress controls</tspan></text>
-  </g>
-  <g transform="translate(32 813)">
-    <use xlink:href="#four"/>
-    <text class="label" x="18" y="27">Policy &amp; governance</text>
-    <text class="question" x="878" y="27">Which actions need approval, and who authorized them?</text>
-    <text class="item" y="66"><tspan x="121">Tool permissions</tspan><tspan x="339">Human approval</tspan><tspan x="557">Usage quotas</tspan><tspan x="775">Audit logs</tspan></text>
-  </g>
-  <g transform="translate(32 916)">
-    <use xlink:href="#five"/>
-    <text class="label" x="18" y="27">Observability &amp; evaluation</text>
-    <text class="question" x="878" y="27">Where did two runs diverge, and how did each end?</text>
-    <text class="item" y="66"><tspan x="99">Metrics</tspan><tspan x="273">Runtime logs</tspan><tspan x="448">Trajectories</tspan><tspan x="623">Branch lineage</tspan><tspan x="797">Run outcomes</tspan></text>
-  </g>
+  <path d="M36 565H924" stroke="#548676"/>
+  <text x="38" y="612" class="name">Compute expires. History persists. Authority stays scoped.</text>
+  <text x="38" y="644" class="small">All three attempts can edit their own files. Only the approved attempt can change the shared repository.</text>
 </svg>
