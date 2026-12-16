@@ -2,7 +2,7 @@
 
 An agent can change models, lose a machine, wait a week for a decision and try three different solutions. **What makes that one task?** Our answer is a durable history of the goal, the attempts made so far and the actions that changed the outside world.
 
-![Cladix design proposal. A task survives an idle interval with no compute, forks into three isolated attempts, and publishes only the approved patch. The task keeps the result after all workers stop.](https://raw.githubusercontent.com/cladix-os/.github/main/profile/agent-os.svg?v=3)
+![Cladix design proposal. A task survives an idle interval with no compute, forks into three isolated attempts, and publishes only the approved patch. The OS tracks tasks, attempts, resource leases and external actions.](https://raw.githubusercontent.com/cladix-os/.github/main/profile/agent-os.svg?v=4)
 
 ## Three rules for an Agent OS
 
