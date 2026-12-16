@@ -1,27 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="662" viewBox="0 0 960 662" role="img" aria-labelledby="title summary">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="1036" viewBox="0 0 960 1036" role="img" aria-labelledby="title summary">
   <title id="title">Cladix Agent OS</title>
-  <desc id="summary">A persistent coding session and three isolated rollouts connect to five shared operating system responsibilities.</desc>
+  <desc id="summary">A persistent coding session and three isolated rollouts shape the design of Cladix. The OS manages tasks, state, resources, execution, security and policy. It exports run histories for evaluation.</desc>
   <defs>
     <linearGradient id="demand" x2="0" y2="1">
       <stop stop-color="#bbaaff" stop-opacity=".48"/>
       <stop offset="1" stop-color="#bbaaff" stop-opacity=".04"/>
     </linearGradient>
     <g id="row">
-      <rect width="896" height="65" rx="13" fill="#1c1c24" stroke="#34343f"/>
-      <g fill="#262630">
-        <rect x="210" y="10" width="218" height="45" rx="8"/>
-        <rect x="439" y="10" width="218" height="45" rx="8"/>
-        <rect x="668" y="10" width="218" height="45" rx="8"/>
-      </g>
+      <rect width="896" height="92" rx="13" fill="#1c1c24" stroke="#393941"/>
+    </g>
+    <g id="four" fill="#292933">
+      <use xlink:href="#row"/>
+      <rect x="16" y="40" width="210" height="39" rx="7"/>
+      <rect x="234" y="40" width="210" height="39" rx="7"/>
+      <rect x="452" y="40" width="210" height="39" rx="7"/>
+      <rect x="670" y="40" width="210" height="39" rx="7"/>
+    </g>
+    <g id="five" fill="#292933">
+      <use xlink:href="#row"/>
+      <rect x="16" y="40" width="166" height="39" rx="7"/>
+      <rect x="190" y="40" width="166" height="39" rx="7"/>
+      <rect x="364" y="40" width="168" height="39" rx="7"/>
+      <rect x="540" y="40" width="166" height="39" rx="7"/>
+      <rect x="714" y="40" width="166" height="39" rx="7"/>
     </g>
     <style>
       text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #f8f7fb }
       .tag { font: bold 14px monospace; letter-spacing: 1.8px; fill: #bdbcc9 }
       .heading { font-size: 21px; font-weight: bold }
-      .label { font-size: 19px; font-weight: bold; fill: #e3dbff }
-      .item { font-size: 18px; text-anchor: middle }
+      .label { font-size: 19px; font-weight: bold; fill: #c5b7ff }
+      .item { font-size: 17px; text-anchor: middle }
       .note { font-size: 16px; fill: #bdbcc9 }
-      .icon { fill: none; stroke: #bbaaff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+      .question { font-size: 16px; text-anchor: end; fill: #c2c1cf }
       .pulse { opacity: 0 }
       @media (prefers-reduced-motion: no-preference) {
         .pulse { opacity: 1; stroke-dasharray: 15 460; animation: flow 5s linear infinite }
@@ -29,7 +39,7 @@
       }
     </style>
   </defs>
-  <rect width="960" height="662" rx="22" fill="#131318"/>
+  <rect width="960" height="1036" rx="22" fill="#131318"/>
   <g transform="translate(26 18) scale(.52)" fill="#bbaaff">
     <path d="M14 21H31C57 21 61 55 87 64C61 73 57 107 31 107H14L44 64Z"/>
     <path d="M114 21H98C83 21 76 32 69 42Q76 51 87 55ZM114 107H98C83 107 76 96 69 86Q76 77 87 73Z"/>
@@ -65,38 +75,47 @@
   </g>
   <path d="M251 254V276H709V254M480 276V298" fill="none" stroke="#696478" stroke-width="2"/>
   <circle cx="480" cy="276" r="4" fill="#bbaaff"/>
-  <text class="tag" x="32" y="282">OS DESIGN</text>
+  <text class="tag" x="32" y="282">TARGET ARCHITECTURE</text>
   <g transform="translate(32 298)">
-    <use xlink:href="#row"/>
-    <path class="icon" d="M21 32a11 11 0 1 1 3 8M21 24v8h8M32 26v7l5 3"/>
-    <text class="label" x="59" y="39">Continuity</text>
-    <text class="item" y="39"><tspan x="319">Persistent files</tspan><tspan x="548">Pause and resume</tspan><tspan x="777">Snapshots</tspan></text>
+    <use xlink:href="#five"/>
+    <text class="label" x="18" y="27">Agent orchestration</text>
+    <text class="question" x="878" y="27">What wakes an agent and keeps its task on track?</text>
+    <text class="item" y="66"><tspan x="99">Event triggers</tspan><tspan x="273">Task queues</tspan><tspan x="448">Dispatch</tspan><tspan x="623">Cancellation</tspan><tspan x="797">Failure recovery</tspan></text>
   </g>
-  <g transform="translate(32 370)">
-    <use xlink:href="#row"/>
-    <path class="icon" d="M21 30v-8h8M21 22l8 8M43 35v8h-8M43 43l-8-8M36 22h7v7M21 36v7h7"/>
-    <text class="label" x="59" y="39">Elasticity</text>
-    <text class="item" y="39"><tspan x="319">Memory resizing</tspan><tspan x="548">Parallel forks</tspan><tspan x="777">Resource release</tspan></text>
+  <g transform="translate(32 401)">
+    <use xlink:href="#four"/>
+    <text class="label" x="18" y="27">State &amp; branching</text>
+    <text class="question" x="878" y="27">What survives a pause or becomes the start of a new rollout?</text>
+    <text class="item" y="66"><tspan x="121">Durable workspaces</tspan><tspan x="339">Checkpoints</tspan><tspan x="557">Suspend &amp; resume</tspan><tspan x="775">Isolated forks</tspan></text>
   </g>
-  <g transform="translate(32 442)">
-    <use xlink:href="#row"/>
-    <path class="icon" d="M32 20l11 6v13l-11 6-11-6V26Z M21 26l11 6 11-6M32 32v13"/>
-    <text class="label" x="59" y="39">Isolation</text>
-    <text class="item" y="39"><tspan x="319">Containers</tspan><tspan x="548">Private file copies</tspan><tspan x="777">Network controls</tspan></text>
+  <g transform="translate(32 504)">
+    <use xlink:href="#four"/>
+    <text class="label" x="18" y="27">Scheduling &amp; elasticity</text>
+    <text class="question" x="878" y="27">Where should work run, and when can it release compute?</text>
+    <text class="item" y="66"><tspan x="121">Fair queuing</tspan><tspan x="339">Worker placement</tspan><tspan x="557">Live resizing</tspan><tspan x="775">Idle reclamation</tspan></text>
   </g>
-  <g transform="translate(32 514)">
-    <use xlink:href="#row"/>
-    <path class="icon" d="M32 20l10 4v8q0 8-10 13-10-5-10-13v-8Z M27 32l4 4 6-7"/>
-    <text class="label" x="59" y="39">Permissions</text>
-    <text class="item" y="39"><tspan x="319">Tool access</tspan><tspan x="548">Command approval</tspan><tspan x="777">Output sharing</tspan></text>
+  <g transform="translate(32 607)">
+    <use xlink:href="#five"/>
+    <text class="label" x="18" y="27">Execution environment</text>
+    <text class="question" x="878" y="27">What does the agent get inside its computer?</text>
+    <text class="item" y="66"><tspan x="99">Runtime images</tspan><tspan x="273">Sandboxes</tspan><tspan x="448">Filesystems</tspan><tspan x="623">Shell &amp; desktop</tspan><tspan x="797">Networking</tspan></text>
   </g>
-  <g transform="translate(32 586)">
-    <use xlink:href="#row"/>
-    <g class="icon">
-      <path d="M24 26v12M24 35c0-6 16 0 16-9"/>
-      <circle cx="24" cy="23" r="3"/><circle cx="40" cy="23" r="3"/><circle cx="24" cy="41" r="3"/>
-    </g>
-    <text class="label" x="59" y="39">Learning</text>
-    <text class="item" y="39"><tspan x="319">Trajectories</tspan><tspan x="548">Branch lineage</tspan><tspan x="777">Outcome comparison</tspan></text>
+  <g transform="translate(32 710)">
+    <use xlink:href="#four"/>
+    <text class="label" x="18" y="27">Security &amp; isolation</text>
+    <text class="question" x="878" y="27">Whose identity does the agent use, and what can it reach?</text>
+    <text class="item" y="66"><tspan x="121">Agent identity</tspan><tspan x="339">Scoped credentials</tspan><tspan x="557">Tenant isolation</tspan><tspan x="775">Egress controls</tspan></text>
+  </g>
+  <g transform="translate(32 813)">
+    <use xlink:href="#four"/>
+    <text class="label" x="18" y="27">Policy &amp; governance</text>
+    <text class="question" x="878" y="27">Which actions need approval, and who authorized them?</text>
+    <text class="item" y="66"><tspan x="121">Tool permissions</tspan><tspan x="339">Human approval</tspan><tspan x="557">Usage quotas</tspan><tspan x="775">Audit logs</tspan></text>
+  </g>
+  <g transform="translate(32 916)">
+    <use xlink:href="#five"/>
+    <text class="label" x="18" y="27">Observability &amp; evaluation</text>
+    <text class="question" x="878" y="27">Where did two runs diverge, and how did each end?</text>
+    <text class="item" y="66"><tspan x="99">Metrics</tspan><tspan x="273">Runtime logs</tspan><tspan x="448">Trajectories</tspan><tspan x="623">Branch lineage</tspan><tspan x="797">Run outcomes</tspan></text>
   </g>
 </svg>
