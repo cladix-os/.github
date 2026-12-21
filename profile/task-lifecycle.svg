@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="900" viewBox="0 0 960 900" role="img" aria-labelledby="title description">
-  <title id="title">Cladix Agent OS · The life of a task</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title description">
+  <title id="title">Cladix Execution Layer · The life of a task</title>
   <desc id="description">A build fix waits overnight without a worker. Three workers try independent patches from the same checkpoint. Only B receives permission to publish. Its receipt stays in the task history even after compute returns to zero.</desc>
   <defs>
     <linearGradient id="shade" x2="0" y2="1">
@@ -24,16 +24,16 @@
       }
     </style>
   </defs>
-  <rect width="960" height="900" rx="22" fill="#131318"/>
+  <rect width="960" height="590" fill="#0f172a"/>
   <g transform="translate(31 20) scale(.39)" fill="#bbaaff">
     <path d="M14 21H31C57 21 61 55 87 64C61 73 57 107 31 107H14L44 64Z"/>
     <path d="M114 21H98C83 21 76 32 69 42Q76 51 87 55ZM114 107H98C83 107 76 96 69 86Q76 77 87 73Z"/>
   </g>
-  <text x="94" y="52" class="name">Cladix <tspan class="purple">Agent OS</tspan></text>
+  <text x="94" y="52" class="name">Cladix <tspan class="purple">Execution Layer</tspan></text>
   <text x="922" y="50" text-anchor="end" class="key small">DESIGN PROPOSAL</text>
-  <text x="36" y="109" class="hero">One task, many possible futures.</text>
-  <text x="38" y="144" class="small">A coding agent has one goal — fix a failing build and publish a patch after approval.</text>
-  <rect x="36" y="174" width="888" height="274" rx="16" fill="#1b1a23" stroke="#3b374b"/>
+  <text x="36" y="109" class="hero">One build failure. Three possible fixes.</text>
+  <text x="38" y="144" class="small">The agent waits overnight, then tries three patches. Only the approved patch can ship.</text>
+  <rect x="36" y="174" width="888" height="274" fill="#162137" stroke="#3b374b"/>
   <path d="M402 175H668V447H402Z" fill="url(#shade)"/>
   <g text-anchor="middle" class="purple">
     <text class="key purple" x="113" y="205">INVESTIGATE</text>
@@ -74,7 +74,7 @@
     <path d="M730 311l4 4 7-8"/>
   </g>
   <circle cx="889" cy="309" r="10" fill="#80e1c3"/>
-  <path class="link" stroke="#131318" stroke-width="2.5" d="M884 309l4 4 6-8"/>
+  <path class="link" stroke="#0f172a" stroke-width="2.5" d="M884 309l4 4 6-8"/>
   <path d="M64 422H889V363" class="link" stroke="#8273ae" stroke-width="1.5"/>
   <rect x="278" y="407" width="400" height="29" rx="14" fill="#312b46"/>
   <text x="478" y="427" class="purple" text-anchor="middle">One task history keeps all three outcomes</text>
@@ -95,30 +95,4 @@
     <text x="734" y="558" class="small">0</text>
     <text x="845" y="558" class="small">1</text>
   </g>
-  <path d="M36 565H924" stroke="#548676"/>
-  <text x="38" y="614" class="name">What the OS manages</text>
-  <text x="922" y="612" text-anchor="end" class="key small">PROPOSED OPERATIONS</text>
-  <g stroke="#35353f">
-    <path d="M36 633H924M36 683H924M36 733H924M36 783H924M36 833H924"/>
-  </g>
-  <g class="link" stroke-width="2">
-    <path stroke="#c6b6ff" d="M42 658H66M42 708H48Q54 708 58 700H66M48 708Q54 708 58 716H66"/>
-    <path stroke="#80e1c3" d="M47 750H42V766H47M61 750H66V766H61M49 758H59"/>
-    <path stroke="#ffcc88" d="M44 808l7 7 14-15"/>
-  </g>
-  <text x="84" y="664" class="purple" font-weight="bold">Task</text>
-  <text x="84" y="714" class="purple" font-weight="bold">Attempt</text>
-  <text x="84" y="764" class="green" font-weight="bold">Lease</text>
-  <text x="84" y="814" class="gold" font-weight="bold">External action</text>
-  <text x="244" y="664">A goal and a history that survive any worker.</text>
-  <text x="244" y="714">An isolated path from a known checkpoint.</text>
-  <text x="244" y="764">Time, compute and access with explicit limits.</text>
-  <text x="244" y="814">A proposed change with a traceable outcome.</text>
-  <g text-anchor="end">
-    <text x="922" y="664" class="operation">create · wait · resume</text>
-    <text x="922" y="714" class="operation">checkpoint · fork · discard</text>
-    <text x="922" y="764" class="operation">grant · resize · revoke</text>
-    <text x="922" y="814" class="operation">propose · approve · verify</text>
-  </g>
-  <text x="480" y="871" class="small" text-anchor="middle">One long-running agent spans many leases. One RL rollout batch spans many attempts.</text>
 </svg>

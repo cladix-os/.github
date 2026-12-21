@@ -1,19 +1,35 @@
-# What should an operating system for agents preserve?
+# Cladix
 
-An agent can change models, lose a machine, wait a week for a decision and try three different solutions. **What makes that one task?** Our answer is a durable history of the goal, the attempts made so far and the actions that changed the outside world.
+**Cladix is an open-source execution layer for AI agents.**
 
-![Cladix design proposal. A task survives an idle interval with no compute, forks into three isolated attempts, and publishes only the approved patch. The OS tracks tasks, attempts, resource leases and external actions.](https://raw.githubusercontent.com/cladix-os/.github/main/profile/task-lifecycle.svg)
+**Durable. Forkable. Elastic. Secure. Governed.**
 
-## Three rules for an Agent OS
+A coding agent spends an hour reproducing a build failure. It needs to wait
+overnight for review, then try three fixes. An RL trainer might need hundreds
+of attempts from the same starting point. Both have a reason to save the work
+that got them there.
 
-**Work outlives compute.** A task owns its history and checkpoints. A worker borrows them for a limited time. Waiting for a reviewer can take zero workers. Exploring a hundred alternatives can take a hundred. The task keeps the same identity through both.
+**Developer preview.** The source repository is currently private. The diagram
+shows the execution model we are building toward.
 
-**A fork inherits a past, not a budget or a permission.** Each attempt gets its own writable state. The parent sets a shared spending limit and delegates only the access each attempt needs. A hundred reinforcement learning rollouts can start from the same checkpoint without multiplying the budget a hundredfold.
+![One task waits for review, branches into three attempts and authorizes only the selected patch for publication. Worker demand changes while the task keeps its history.](https://raw.githubusercontent.com/cladix-os/.github/main/profile/task-lifecycle.svg)
 
-**Restoring a checkpoint cannot undo an external action.** Imagine a worker publishes a patch and crashes before it records the result. The next worker needs the original operation ID and a way to check what happened. If it cannot establish the outcome, it must surface that uncertainty before trying again.
+## Where we are headed
 
-The agent chooses what to try. A person or evaluator decides which result is useful. Cladix should make it possible to tell which attempt ran, what it could do and what it actually changed.
+- **Durable.** Keep progress when the machine changes.
+- **Forkable.** Explore alternatives from a shared starting point.
+- **Elastic.** Match compute to demand, from long waits to bursts of rollouts.
+- **Secure.** Isolate each attempt and limit its access to data and tools.
+- **Governed.** Keep people in control of consequential actions and make their outcomes traceable.
 
-## Where we are today
+## What works today
 
-This is a design proposal. Our local Docker prototype can pause processes, resize memory and fork a filesystem into 1–32 independent copies. Pausing retains memory. Forks start fresh processes. We test trajectory export separately with sample runs. End-to-end recovery, shared budgets and authorization across forks remain design goals.
+The local Docker preview can pause processes, resize memory and fork a
+filesystem into independent writable copies. A pause retains memory.
+A fork starts fresh processes. Recovering a complete session on another
+worker remains a goal.
+
+A checkpoint can restore the workspace. It cannot undo a published patch.
+If a worker disappears after publishing, its replacement needs to check what
+happened before it retries. That is why the execution history matters as much
+as the snapshot.
